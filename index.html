@@ -594,6 +594,12 @@ h2 { font-size:clamp(30px,3.7vw,42px); } .card h3 { font-size:24px;line-height:1
         <p>A Nasdaq-100 futures replay tool for stepping through one-second data, drawing on the chart and practising with a paper trading ticket.</p>
         <div class="foot">Python · Market data · Replay</div>
       </a>
+      <a class="card" href="#discretionary-trading">
+        <div class="when">Personal milestone · Trading</div>
+        <h3>Learning to trade</h3>
+        <p>A reflection on the research, setbacks and persistence behind my first payout as a discretionary intraday trader.</p>
+        <div class="foot">Personal journey · LinkedIn</div>
+      </a>
       <a class="card" href="#battlecode">
         <div class="when">Nov 2026 · Cambridge Battlecode</div>
         <h3>Autonomous game agents</h3>
@@ -1113,6 +1119,21 @@ pieces.benchmark.body = [
  {text:"The most accurate model is not necessarily the best fit for every application. Latency and energy become part of the design problem when a model has to run under practical constraints. Building the benchmark made those constraints visible rather than treating them as an afterthought."}
 ];
 
+
+pieces["discretionary-trading"] = {
+ nav:"#projects", back:"#projects", backLabel:"Projects", kicker:"Personal milestone · Trading", title:"Learning to trade: a first milestone",
+ lede:"A personal reflection on the persistence, research and setbacks behind my first payout as a discretionary intraday trader.",
+ links:[{href:"https://www.linkedin.com/posts/benjaminbiweili_today-marks-a-significant-milestone-in-my-share-7477519076949426176-vN0s/",label:"LinkedIn"}],
+ body:[
+ {kind:"h",text:"A milestone, not a finish line"},
+ {text:"Receiving my first payout from a retail proprietary trading firm was a milestone in a journey that began during my first year at university. The amount was $506, but what mattered to me was the work and persistence behind it."},
+ {kind:"h",text:"Learning through the setbacks"},
+ {text:"I began sceptical that intraday trading could offer a repeatable edge. I spent time studying different approaches, backtesting ideas and examining what held up. Many did not. Those failed tests were frustrating, but they helped me develop a more critical approach to the next idea."},
+ {text:"The experience was also personal: it challenged my confidence and required me to keep going when progress was hard to see. My LinkedIn post shares more about that journey in my own words."},
+ {kind:"h",text:"What comes next"},
+ {text:"One payout is a milestone, not evidence of long-term consistency. My focus is on continuing to learn and being disciplined about the process. The post below captures what reaching that first milestone meant to me."}
+ ]
+};
 
 pieces["nq-tape"] = {
  nav: "#projects", back: "#projects", backLabel: "Projects", kicker: "Market tools · Python", title: "NQ Tape: a market replay tool",
