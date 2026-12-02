@@ -1,34 +1,1330 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Benjamin Li — quantitative research, machine learning, and things built to be tested.">
-<title>Benjamin Li — Research &amp; Engineering</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benjamin Li</title>
+<meta name="description" content="Benjamin Li is a quantitative researcher working on deep reinforcement learning for systematic trading. MEng Robotics and Artificial Intelligence at UCL.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#e8eee9;--muted:#a7b6af;--bg:#101a18;--panel:#182723;--line:#34463f;--accent:#c6ee95;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.wrap{width:min(1180px,calc(100% - 64px));margin:auto}header{border-bottom:1px solid var(--line)}.nav{height:80px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:700;letter-spacing:.1em;font-size:.85rem}.navlinks{display:flex;gap:32px;color:var(--muted);font-size:.9rem}.navlinks a:hover,.contact a:hover{color:var(--accent)}.hero{padding:105px 0 95px;display:grid;grid-template-columns:1.55fr .65fr;gap:80px;align-items:end}.eyebrow,.label{color:var(--accent);font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700}.hero h1{font:500 clamp(3.7rem,8vw,7.4rem)/.98 var(--serif);letter-spacing:-.055em;margin:28px 0}.hero h1 em{color:var(--accent);font-weight:500}.intro{max-width:640px;font-size:clamp(1.12rem,1.6vw,1.35rem);color:#c7d3cc;line-height:1.65}.hero-aside{border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:.92rem}.hero-aside strong{display:block;color:var(--ink);font-weight:500;margin-bottom:8px}.section{padding:90px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.section-head h2,.about h2,.contact h2{font:500 clamp(2.4rem,4vw,4rem)/1.1 var(--serif);letter-spacing:-.035em;margin:10px 0}.section-head p{color:var(--muted);max-width:400px;margin:0}.feature{display:grid;grid-template-columns:1fr 1fr;background:var(--panel);min-height:330px}.feature-art{position:relative;overflow:hidden;display:grid;place-items:center;background:#c6ee95;color:#14231c}.orbit{width:210px;height:210px;border:1px solid #557a4e;border-radius:50%;position:relative}.orbit:before,.orbit:after{content:'';position:absolute;border:1px solid #557a4e;border-radius:50%;inset:28px}.orbit:after{inset:62px;background:#1e3d2d}.orbit span{position:absolute;width:13px;height:13px;border-radius:50%;background:#1e3d2d;left:27px;top:30px}.feature-copy{padding:48px;display:flex;flex-direction:column;justify-content:center}.feature h3,.project h3{font:500 1.8rem/1.2 var(--serif);margin:12px 0}.feature p,.project p,.about p{color:#b8c7bf}.text-link{color:var(--accent);font-size:.9rem;font-weight:700;margin-top:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:22px}.project{background:var(--bg);padding:30px;min-height:260px;display:flex;flex-direction:column;transition:background .2s}.project:hover,.feature:hover .feature-copy{background:#21342d}.project p{margin:0 0 20px}.project .text-link{margin-top:auto}.project .label{color:#9caf9f}.about{display:grid;grid-template-columns:1fr 1fr;gap:80px}.about-copy{font-size:1.1rem}.about-copy p:first-child{margin-top:0}.contact{background:var(--accent);color:#14231c;padding:75px 0}.contact .eyebrow{color:#315f3f}.contact-inner{display:flex;justify-content:space-between;align-items:end;gap:30px}.contact h2{max-width:650px}.contact-links{display:flex;gap:24px;font-weight:700;white-space:nowrap}.contact a:hover{color:#497445}footer{padding:25px 0;color:var(--muted);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:20px}.article{max-width:780px;margin:auto;padding:75px 0 100px}.back{color:var(--accent);font-weight:700;font-size:.9rem}.article h1{font:500 clamp(3rem,6vw,5rem)/1.05 var(--serif);letter-spacing:-.04em;margin:30px 0 20px}.article .summary{font-size:1.3rem;color:#bfcfc5}.article-body{border-top:1px solid var(--line);margin-top:40px;padding-top:25px;font-size:1.08rem;color:#c7d3cc}.article-body h2{font:500 1.8rem var(--serif);color:var(--ink);margin-top:42px}.article-body p{margin:0 0 22px}.embed{margin-top:45px;border-top:1px solid var(--line);padding-top:25px}.embed iframe{display:block;width:min(100%,550px);height:580px;border:0;background:white}.embed p{color:var(--muted);font-size:.9rem}.embed a{color:var(--accent);text-decoration:underline}[hidden]{display:none!important}@media(max-width:750px){.wrap{width:min(100% - 36px,1180px)}.nav{height:70px}.navlinks{gap:16px;font-size:.82rem}.hero{padding:70px 0;grid-template-columns:1fr;gap:30px}.hero h1{font-size:clamp(3.6rem,15vw,5.5rem)}.section{padding:65px 0}.section-head,.contact-inner{display:block}.section-head p{margin-top:16px}.feature{grid-template-columns:1fr}.feature-art{min-height:220px}.feature-copy{padding:30px}.grid{grid-template-columns:1fr}.project{min-height:210px}.about{grid-template-columns:1fr;gap:25px}.contact-links{margin-top:30px;flex-wrap:wrap}.footer-inner{display:block}}
+:root {
+  color-scheme: light;
+  --page: #f7f6f2;
+  --surface: #fcfcfb;
+  --surface-2: #efeee8;
+  --ink: #111110;
+  --ink-2: #4d4c48;
+  --muted: #76746d;
+  --line: rgba(17,17,16,0.12);
+  --good: #0ca30c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #111110;
+    --surface: #1a1a19;
+    --surface-2: #232321;
+    --ink: #f0efec;
+    --ink-2: #c3c2b7;
+    --muted: #96948b;
+    --line: rgba(255,255,255,0.12);
+    --good: #3fbf3f;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #111110;
+  --surface: #1a1a19;
+  --surface-2: #232321;
+  --ink: #f0efec;
+  --ink-2: #c3c2b7;
+  --muted: #96948b;
+  --line: rgba(255,255,255,0.12);
+  --good: #3fbf3f;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+a { color: inherit; }
+header.top {
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--page) 88%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.progress {
+  position: absolute; left: 0; bottom: 0; height: 2px; width: 0;
+  background: var(--ink); pointer-events: none;
+}
+.bar {
+  max-width: 1080px; margin: 0 auto; padding: 18px 24px;
+  display: flex; align-items: center; gap: 28px;
+}
+.brand {
+  font-weight: 600; letter-spacing: .18em; font-size: 13px; text-decoration: none;
+}
+nav { display: flex; gap: 22px; flex: 1; }
+nav a {
+  color: var(--muted); text-decoration: none; font-size: 14px;
+  padding: 2px 0; border-bottom: 1px solid transparent;
+}
+nav a:hover, a.aside:hover { color: var(--ink); }
+nav a[aria-current="page"], a.aside[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+a.aside {
+  margin-left: auto; color: var(--muted); text-decoration: none; font-size: 14px;
+  padding: 2px 0; border-bottom: 1px solid transparent;
+}
+button.theme {
+  border: 1px solid var(--line); background: transparent; color: var(--ink-2);
+  width: 32px; height: 32px; border-radius: 50%; font: inherit; font-size: 14px;
+  cursor: pointer; display: grid; place-items: center;
+}
+button.theme:hover { color: var(--ink); }
+main { max-width: 1080px; margin: 0 auto; padding: 0 24px 80px; }
+main.enter { animation: rise .5s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+section { scroll-margin-top: 84px; }
+.hero { padding: 72px 0 28px; }
+.eyebrow {
+  font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--muted); margin: 0 0 18px;
+}
+h1 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400; font-size: clamp(52px, 8vw, 92px);
+  line-height: 0.96; letter-spacing: -0.02em; margin: 0 0 22px;
+}
+h1 em { font-style: italic; color: var(--ink-2); }
+h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400; font-size: clamp(32px, 4vw, 44px);
+  line-height: 1.05; margin: 0;
+}
+.lede { font-size: clamp(18px, 2vw, 21px); line-height: 1.5; color: var(--ink-2); max-width: 40em; margin: 0; }
+.lede + .lede { margin-top: 16px; }
+a.item, a.card, .study a { text-decoration: none; color: inherit; }
+a.item:hover h3, a.card:hover h3, .study a:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+#read .block { padding-top: 8px; }
+.prose { max-width: 68ch; }
+.prose p { margin: 0 0 16px; color: var(--ink-2); font-size: 17px; line-height: 1.65; }
+.prose h2 { font-size: 28px; margin: 28px 0 12px; }
+.prose ul { margin: 0 0 16px; padding-left: 1.15em; color: var(--ink-2); }
+.prose li { margin: 0 0 8px; line-height: 1.55; }
+.prose a, .meta a { color: var(--ink); }
+.meta {
+  display: flex; flex-wrap: wrap; gap: 10px 22px;
+  margin: 28px 0 0; padding-top: 22px; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: 14px;
+}
+.block { padding: 64px 0 0; }
+.block-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 8px; }
+.item {
+  display: grid; grid-template-columns: 210px 1fr; gap: 28px;
+  padding: 28px 0; border-top: 1px solid var(--line);
+}
+.when { color: var(--muted); font-size: 14px; padding-top: 4px; }
+.item h3 { font-size: 18px; font-weight: 600; margin: 0 0 4px; }
+.where { color: var(--ink-2); margin: 0 0 12px; font-size: 15px; }
+.item p { margin: 0 0 10px; color: var(--ink-2); max-width: 68ch; }
+.item p:last-child { margin-bottom: 0; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 18px; }
+.card {
+  position: relative; overflow: hidden;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+  padding: 24px 24px 22px; display: flex; flex-direction: column; min-height: 220px;
+  transition: border-color .2s ease, transform .2s ease;
+}
+.card::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(220px circle at var(--x, 50%) var(--y, 0%), color-mix(in srgb, var(--ink) 9%, transparent), transparent 68%);
+  opacity: 0; transition: opacity .25s ease;
+}
+.card:hover { border-color: color-mix(in srgb, var(--ink) 35%, var(--line)); transform: translateY(-3px); }
+.card:hover::before { opacity: 1; }
+.card > * { position: relative; }
+.card .when { padding-top: 0; margin-bottom: 14px; }
+.card h3 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400; font-size: 28px; line-height: 1.1; margin: 0 0 10px;
+}
+.card p { margin: 0; color: var(--ink-2); font-size: 15px; }
+.card .foot { margin-top: auto; padding-top: 18px; color: var(--muted); font-size: 13px; }
+a.case-link { text-decoration: none; color: inherit; }
+a.case-link:hover { border-color: var(--ink); }
+a.case-link .pair {
+  margin-top: auto; padding-top: 22px;
+  display: flex; gap: 28px;
+}
+a.case-link .sharpe {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 46px; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums;
+}
+a.case-link .sharpe span {
+  display: block; margin-top: 8px;
+  font-family: Inter, system-ui, sans-serif; font-size: 13px; color: var(--muted);
+}
+.wide { grid-column: 1 / -1; }
+.study { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 18px; }
+.study article, .study a {
+  border-top: 1px solid var(--ink); padding-top: 16px; display: block;
+}
+.study h3 { font-size: 18px; margin: 0 0 6px; }
+.study p { margin: 0; color: var(--ink-2); font-size: 15px; }
+.study .when { display: block; margin-bottom: 8px; }
+.skills { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 18px; }
+.skills div { border-top: 1px solid var(--line); padding-top: 14px; }
+.skills h3 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin: 0 0 8px; }
+.skills p { margin: 0; color: var(--ink-2); }
+footer { border-top: 1px solid var(--line); margin-top: 72px; }
+footer .in {
+  max-width: 1080px; margin: 0 auto; padding: 22px 24px 32px;
+  display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  font-size: 14px;
+}
+footer a { color: var(--ink-2); text-decoration: none; }
+footer a:hover { color: var(--ink); }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); margin: 22px 0 0; }
+.stats > div { padding: 18px 18px 4px 0; }
+.stats > div + div { padding-left: 18px; border-left: 1px solid var(--line); }
+.stats .v { font-family: "Instrument Serif", Georgia, serif; font-size: clamp(32px, 4vw, 46px); line-height: 1; font-variant-numeric: tabular-nums; }
+.stats .k { font-size: 13px; color: var(--muted); margin-top: 8px; }
+.years { display: grid; grid-template-columns: repeat(9, 1fr); gap: 8px; margin: 18px 0 0; align-items: end; }
+.years div { border-top: 1px solid var(--line); padding-top: 8px; }
+.years i {
+  display: block; height: calc(var(--p) * 3.4px); margin-bottom: 10px; border-radius: 2px 2px 0 0;
+  background: var(--ink); transform-origin: bottom; transform: scaleY(0);
+}
+.years.in i { animation: grow .7s cubic-bezier(.2,.7,.2,1) forwards; }
+.years i.oos { background: var(--good); }
+.years div:hover i { filter: brightness(1.3); }
+@keyframes grow { to { transform: scaleY(1); } }
+.years b { display: block; font-weight: 500; font-variant-numeric: tabular-nums; }
+.years span { color: var(--muted); font-size: 12px; }
+.pods { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 16px; }
+.pods article {
+  border-top: 1px solid var(--ink); padding: 12px 10px 4px 0; cursor: pointer;
+  transition: opacity .2s ease, background .2s ease;
+}
+.pods.is-picked article { opacity: .38; }
+.pods.is-picked article.on { opacity: 1; background: var(--surface); }
+.pods h3 { font-size: 15px; margin: 0 0 6px; }
+.pods p { margin: 0; color: var(--ink-2); font-size: 14px; }
+.case { margin-top: 36px; scroll-margin-top: 96px; }
+.case h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1.1; margin: 0 0 10px; }
+.mech { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 16px 0; }
+.mech div { padding: 14px 16px 14px 0; font-size: 14px; color: var(--ink-2); }
+.mech div + div { padding-left: 16px; border-left: 1px solid var(--line); }
+.mech b { display: block; font-size: 11px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 9px 14px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 500; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+td.n, th.n { text-align: right; }
+.note { font-size: 13px; color: var(--muted); margin: 14px 0 0; max-width: 72ch; }
+td .note { display: block; margin: 4px 0 0; }
+h1.section { font-size: clamp(44px, 6vw, 72px); }
+ol.gate { list-style: none; margin: 8px 0 0; padding: 0; counter-reset: gate; }
+ol.gate li {
+  counter-increment: gate;
+  display: grid; grid-template-columns: 52px 1fr; gap: 8px 16px;
+  padding: 18px 0; border-top: 1px solid var(--line); cursor: pointer;
+}
+ol.gate li p { max-height: 0; overflow: hidden; opacity: 0; margin: 0; transition: max-height .35s ease, opacity .25s ease, margin .35s ease; }
+ol.gate li.open p { max-height: 14em; opacity: 1; margin-top: 4px; }
+ol.gate li::before {
+  content: counter(gate, decimal-leading-zero);
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 26px; color: var(--muted); line-height: 1.1;
+}
+ol.gate h3 { font-size: 16px; font-weight: 600; margin: 0 0 4px; }
+ol.gate p { margin: 0; color: var(--ink-2); max-width: 68ch; }
+.plots { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 22px; margin-top: 22px; }
+.plots .wide { grid-column: 1 / -1; }
+figure.chart { margin: 0; }
+figure.chart h3 { font-size: 15px; font-weight: 600; margin: 0 0 8px; font-family: Inter, system-ui, sans-serif; }
+canvas.plot { width: 100%; height: 250px; display: block; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 12px; color: var(--muted); margin: 8px 0 0; }
+.swatch { width: 18px; height: 3px; display: inline-block; margin-right: 6px; vertical-align: middle; }
+.swatch.is { background: var(--ink); }
+.swatch.oos { background: var(--good); }
+.swatch.null { background: var(--muted); }
+.mast { display: flex; align-items: center; gap: 22px; margin-bottom: 20px; }
+.mast .eyebrow { margin-bottom: 8px; }
+.mast h1 { margin: 0; }
+.mark { width: 104px; height: 104px; flex: none; display: block; }
+.hero-grid { display: grid; grid-template-columns: 1.35fr .75fr; gap: 56px; align-items: end; }
+.index { display: flex; flex-direction: column; }
+.index a {
+  display: grid; grid-template-columns: 32px 1fr; column-gap: 12px; row-gap: 2px;
+  padding: 14px 4px; border-top: 1px solid var(--line); text-decoration: none;
+  color: var(--ink); font-size: 16px;
+  transition: padding .2s ease, background .2s ease;
+}
+.index a:last-child { border-bottom: 1px solid var(--line); }
+.index a:hover { padding-left: 12px; background: var(--surface); }
+.index span { color: var(--muted); font-size: 12px; padding-top: 8px; font-variant-numeric: tabular-nums; }
+.index b { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1; }
+.index a:hover b { font-style: italic; }
+.index em { grid-column: 2; font-style: normal; color: var(--muted); font-size: 13px; }
+.studio { display: grid; grid-template-columns: 300px 1fr; gap: 18px; margin-top: 22px; align-items: stretch; }
+.studio-nav { display: flex; flex-direction: column; }
+.studio-nav button {
+  appearance: none; background: transparent; color: inherit; font: inherit; text-align: left;
+  border: 0; border-top: 1px solid var(--line); padding: 14px 10px; cursor: pointer;
+  display: grid; grid-template-columns: 28px 1fr; gap: 2px 10px; align-items: baseline;
+}
+.studio-nav button:last-child { border-bottom: 1px solid var(--line); }
+.studio-nav button small { grid-column: 2; color: var(--muted); font-size: 12px; }
+.studio-nav button span { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.studio-nav button b { font-weight: 500; font-size: 15px; }
+.studio-nav button[aria-selected="true"] { background: var(--surface); }
+.studio-nav button[aria-selected="true"] b { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 22px; }
+.studio-panel {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+  padding: 28px 28px 24px; display: flex; flex-direction: column; min-height: 320px;
+}
+.studio-panel[hidden] { display: none; }
+.studio-panel h3 {
+  font-family: "Instrument Serif", Georgia, serif; font-weight: 400;
+  font-size: clamp(32px, 4vw, 44px); line-height: 1; margin: 0 0 12px;
+}
+.studio-panel p { margin: 0; color: var(--ink-2); max-width: 46em; }
+.studio-panel .pair { margin-top: auto; padding-top: 28px; display: flex; gap: 36px; }
+.studio-panel .sharpe {
+  font-family: "Instrument Serif", Georgia, serif; font-size: 52px; line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.studio-panel .sharpe span {
+  display: block; margin-top: 8px; font-family: Inter, system-ui, sans-serif;
+  font-size: 13px; color: var(--muted);
+}
+.studio-panel .open {
+  margin-top: 22px; align-self: flex-start; color: var(--ink); font-size: 14px;
+  text-decoration: none; border-bottom: 1px solid var(--ink); padding-bottom: 2px;
+}
+.studio-panel .open:hover { font-style: italic; }
+a.item { transition: background .2s ease; }
+a.item:hover { background: color-mix(in srgb, var(--surface) 70%, transparent); }
+a.item h3::after {
+  content: "→"; display: inline-block; margin-left: 8px; color: var(--muted);
+  transition: transform .2s ease;
+}
+a.item:hover h3::after { transform: translateX(4px); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .mark { filter: invert(1); }
+}
+:root[data-theme="dark"] .mark { filter: invert(1); }
+@media (max-width: 800px) {
+  .item, .cards, .study, .skills, .stats, .pods, .mech, .hero-grid, .studio { grid-template-columns: 1fr 1fr; }
+  .hero-grid, .studio { grid-template-columns: 1fr; }
+  .studio-nav { flex-direction: row; overflow-x: auto; }
+  .studio-nav button { min-width: 168px; border-bottom: 1px solid var(--line); }
+  .plots, .plots .wide { grid-template-columns: 1fr; grid-column: auto; }
+  .years { grid-template-columns: repeat(3, 1fr); }
+  .stats > div + div { border-left: 0; padding-left: 0; }
+  .stats > div:nth-child(odd) { padding-right: 12px; }
+  .mech div + div, .pods article { border-left: 0; padding-left: 0; }
+  .wide { grid-column: auto; }
+  .bar { padding: 14px 16px; gap: 16px; }
+  nav { gap: 14px; }
+  main { padding: 0 16px 56px; }
+  .hero { padding: 44px 0 20px; }
+  footer .in { padding: 20px 16px 28px; }
+}
+@media (max-width: 640px) {
+  .bar { flex-wrap: wrap; row-gap: 8px; }
+  .brand { white-space: nowrap; }
+  a.aside { order: 2; }
+  button.theme { order: 2; }
+  nav { flex-basis: 100%; order: 3; }
+  .hero { padding-top: 132px; }
+  .explore { grid-template-columns: 1fr; }
+  .mark { width: 72px; height: 72px; }
+  .studio-nav { flex-direction: column; overflow: visible; }
+  .studio-nav button { min-width: 0; }
+  .studio-panel .sharpe { font-size: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  main.enter, .years i, .card, a.item h3::after, .index a, ol.gate li p { animation: none; transition: none; }
+  .years i { transform: none; }
+  .card:hover { transform: none; }
+}
+
+/* A restrained, technical visual language for the original portfolio. */
+:root, :root[data-theme="light"] { --page:#f0f2f4; --surface:#fafbfc; --surface-2:#e5e9ed; --ink:#141b24; --ink-2:#44505c; --muted:#65717d; --line:rgba(31,45,60,.16); --good:#526e87; }
+:root[data-theme="dark"] { --page:#0d1117; --surface:#151c25; --surface-2:#1b2530; --ink:#edf2f6; --ink-2:#b2bec9; --muted:#8b9aa8; --line:rgba(194,210,225,.16); --good:#a1bbd1; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --page:#0d1117; --surface:#151c25; --surface-2:#1b2530; --ink:#edf2f6; --ink-2:#b2bec9; --muted:#8b9aa8; --line:rgba(194,210,225,.16); --good:#a1bbd1; } }
+body { background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:80px 80px;background-attachment:fixed; }
+header.top { border-bottom:1px solid var(--line); backdrop-filter:blur(18px); }
+main { background:var(--page); padding-left:32px; padding-right:32px; border-left:1px solid var(--line);border-right:1px solid var(--line); }
+h1,h2,.card h3 { font-family:Inter,system-ui,sans-serif;letter-spacing:-.055em;font-weight:500; }
+h1 { font-size:clamp(48px,7vw,82px);line-height:1.02; } h1 em { font-style:normal;color:var(--muted); }
+h2 { font-size:clamp(30px,3.7vw,42px); } .card h3 { font-size:24px;line-height:1.2; }
+.card,.chart,.study a { border-radius:3px; } .card { min-height:235px; } .eyebrow { font-size:13px;letter-spacing:.16em; }
+.prose { max-width:74ch; } .prose p { font-size:17px;line-height:1.8;margin-bottom:22px; } .prose h2 { font-size:24px;letter-spacing:-.035em;margin:42px 0 16px; }
+.linkedin-embed { margin:48px 0 0;padding-top:24px;border-top:1px solid var(--line); } .linkedin-embed iframe { display:block;width:min(100%,550px);height:600px;border:0;background:white; } .linkedin-embed p { margin-top:12px;font-size:14px; }
+@media(max-width:650px){ main {padding-left:20px;padding-right:20px;} .mast {align-items:flex-start;flex-direction:column;gap:16px;} .mast .mark {width:56px;height:56px;} }
+
 </style>
 </head>
-<body><header><div class="wrap nav"><a class="brand" href="#top">BENJAMIN LI</a><nav class="navlinks" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
-<main id="home"><div class="wrap"><section class="hero" id="top"><div><div class="eyebrow">Research · Engineering · London</div><h1>Curious about<br>how things <em>work.</em></h1><p class="intro">I’m Benjamin, a robotics and AI student at UCL. I build and test ideas at the intersection of machine learning, markets and decision-making.</p></div><div class="hero-aside"><strong>Research should stand up to scrutiny.</strong>That means asking good questions, testing the uncomfortable cases, and being honest about what the results do—and don’t—say.</div></section>
-<section class="section" id="work"><div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Ideas, put to the test.</h2></div><p>A mix of research, engineering and competitions. Select a project for the story behind it.</p></div>
-<a class="feature" href="#mosaic"><div class="feature-art" aria-hidden="true"><div class="orbit"><span></span></div></div><div class="feature-copy"><div class="label">Independent research · Featured</div><h3>Mosaic Alpha Research</h3><p>A research platform for exploring systematic futures strategies, built around careful testing and realistic assumptions.</p><span class="text-link">Explore the project</span></div></a>
-<div class="grid"><a class="project" href="#predictnow"><span class="label">Research · PredictNow.AI</span><h3>Learning to build a portfolio</h3><p>Exploring reinforcement learning as a way to make portfolio decisions.</p><span class="text-link">Read the story</span></a><a class="project" href="#metalabel"><span class="label">Research · Machine learning</span><h3>When should a model sit out?</h3><p>Using reinforcement learning to filter signals from an existing strategy.</p><span class="text-link">Read the story</span></a><a class="project" href="#thesis"><span class="label">Research · UCL</span><h3>World models for markets</h3><p>Finding useful representations of market states for my final-year project.</p><span class="text-link">Read the story</span></a><a class="project" href="#markets"><span class="label">Consulting · Prediction markets</span><h3>From idea to execution</h3><p>Investigating what it takes to trade systematically in prediction markets.</p><span class="text-link">Read the story</span></a><a class="project" href="#chess"><span class="label">Competition · Optiver</span><h3>Building a chess engine</h3><p>Search, learned evaluation and a place in the London final.</p><span class="text-link">Read the story</span></a><a class="project" href="#battlecode"><span class="label">Competition · Cambridge</span><h3>Battlecode</h3><p>Building an autonomous agent for a competitive strategy game.</p><span class="text-link">Read the story</span></a><a class="project" href="#pedestrian"><span class="label">Research · UCL</span><h3>Predicting pedestrian movement</h3><p>Making trajectory predictions more useful when uncertainty matters.</p><span class="text-link">Read the story</span></a><a class="project" href="#benchmark"><span class="label">Engineering · UCL</span><h3>Looking beyond accuracy</h3><p>A benchmark for comparing models on performance, latency and energy.</p><span class="text-link">Read the story</span></a></div></section>
-<section class="section about" id="about"><div><div class="eyebrow">A little about me</div><h2>I like hard problems and honest answers.</h2></div><div class="about-copy"><p>I’m studying for an MEng in Robotics and Artificial Intelligence at UCL. I’m particularly interested in how learning systems make decisions when the world is noisy, uncertain and constantly changing.</p><p>That curiosity has taken me from portfolio research to chess engines and autonomous game agents. Whatever the setting, I enjoy the cycle of building something, finding out where it breaks and making it better.</p><p>Outside the code, I speak English and Mandarin and am based in London.</p></div></section></div></main>
-<main id="article" hidden><div class="wrap"><article class="article"><a class="back" href="#work">Back to selected work</a><p class="eyebrow" id="article-label"></p><h1 id="article-title"></h1><p class="summary" id="article-summary"></p><div class="article-body" id="article-body"></div><div class="embed" id="embed" hidden><h2>From LinkedIn</h2><iframe id="linkedin-frame" title="LinkedIn post" loading="lazy" allowfullscreen></iframe><p>Can’t see the post? <a id="linkedin-link" target="_blank" rel="noopener noreferrer">Read it on LinkedIn</a>.</p></div></article></div></main>
-<section class="contact" id="contact"><div class="wrap contact-inner"><div><div class="eyebrow">Get in touch</div><h2>Good work starts with a conversation.</h2></div><div class="contact-links"><a href="mailto:benjamin.li.23@ucl.ac.uk">Email</a><a href="https://www.linkedin.com/in/benjaminbiweili">LinkedIn</a><a href="https://github.com/benbwli">GitHub</a></div></div></section><footer><div class="wrap footer-inner"><span>Benjamin Li</span><span>Built with curiosity in London.</span></div></footer>
+<body>
+<header class="top">
+  <div class="progress" id="progress"></div>
+  <div class="bar">
+    <a class="brand" href="#top">BENJAMIN LI</a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#competitions">Competitions</a>
+      <a href="#projects">Projects</a>
+      <a href="#study">Study</a>
+    </nav>
+    <a class="aside" href="#mosaic">Mosaic</a>
+    <button class="theme" id="themeBtn" type="button" aria-label="Switch colour theme">◐</button>
+  </div>
+</header>
+<main id="competitions" hidden>
+  <section class="hero">
+    <p class="eyebrow">Competitions</p>
+    <h1 class="section">Two hackathons</h1>
+    <p class="lede">The AI Chessathon, and Cambridge Battlecode.</p>
+  </section>
+  <section class="block">
+    <a class="item" href="#chess">
+      <div class="when">Sep 2026<br>London</div>
+      <div>
+        <h3>AI Chessathon</h3>
+        <p class="where">Optiver</p>
+        <p>Top 16 of 465 teams, through to the London final. A Numba chess engine with alpha-beta Negamax and a quantised HalfKP NNUE, fine-tuned with DAgger self-play.</p>
+      </div>
+    </a>
+    <a class="item" href="#battlecode">
+      <div class="when">Nov 2026<br>Cambridge</div>
+      <div>
+        <h3>Cambridge Battlecode</h3>
+        <p class="where">3rd of 195 in the UK · 9th of 831 overall</p>
+        <p>Qualified for the finals. A fuel-bounded C++ bot, compiled to WebAssembly, combining beam-search farming with imitation learning.</p>
+      </div>
+    </a>
+  </section>
+</main>
+<main id="mosaic" hidden>
+  <section class="hero">
+    <div class="mast">
+      <img class="mark" src="logo.png" alt="">
+      <div>
+        <p class="eyebrow">Mosaic Alpha Research</p>
+        <h1 class="section">The book, and the gate it has to clear</h1>
+      </div>
+    </div>
+    <p class="lede">Mosaic Alpha Research is a futures book, and the platform that runs it. I begin with an economic hypothesis and write the rule down before testing it. Each strategy trades one contract on $100,000, with one tick of slippage per fill and $0.95 of commission per round trip. Development data ends on 31 December 2022. A strategy joins a pod only after the gate below, and the holdout from 2023 is opened once.</p>
+    <p class="lede">The platform has a broker connection, a monitoring dashboard, and Telegram alerts. The book further down is simulated, not live trading. Alongside it, a PPO meta-labeller cut maximum drawdown by about 30% and raised Sharpe by about 13%, and an MLP-HMM regime detector showed 3.5× the directional edge across more than a million observations.</p>
+  </section>
+
+  <section class="block">
+    <div class="block-head"><h2>The book</h2></div>
+    <p class="lede">Five pods share $500,000 equally, and inside a pod the strategies are equal weight. The combined curve below covers January 2018 to June 2026 and is a simulated research result, not live performance.</p>
+    <div class="stats">
+      <div><div class="v">2.10</div><div class="k">Sharpe, 2018 to 18 Jun 2026</div></div>
+      <div><div class="v">10.7%</div><div class="k">CAGR on $500,000</div></div>
+      <div><div class="v">$1.18m</div><div class="k">Ending equity, $1,183,160</div></div>
+      <div><div class="v">76</div><div class="k">Strategies across five pods</div></div>
+    </div>
+    <div class="years" aria-label="Calendar-year returns">
+      <div><b>10.4%</b><span>2018</span></div>
+      <div><b>4.6%</b><span>2019</span></div>
+      <div><b>7.7%</b><span>2020</span></div>
+      <div><b>11.3%</b><span>2021</span></div>
+      <div><b>18.9%</b><span>2022</span></div>
+      <div><b>5.4%</b><span>2023</span></div>
+      <div><b>16.1%</b><span>2024</span></div>
+      <div><b>10.8%</b><span>2025</span></div>
+      <div><b>6.0%</b><span>2026 to 18 Jun</span></div>
+    </div>
+    <div class="plots">
+      <figure class="chart wide">
+        <h3>Combined equity curve · simulated book</h3>
+        <canvas class="plot" id="bookEq" aria-label="Weekly equity of the book, split at 2023"></canvas>
+        <p class="legend"><span><i class="swatch is"></i>In sample, through 2022</span><span><i class="swatch oos"></i>Holdout, from 2023</span></p>
+        <figcaption class="note">Weekly equity, 5 January 2018 to 19 June 2026, ending at $1,183,160. The colour changes on the first week of 2023. Through 2022 the book’s Sharpe was 2.05 and its CAGR 10.5%. From 2023 through 18 June 2026, Sharpe 2.16 and CAGR 11.1%. Every calendar year in the window finished higher.</figcaption>
+      </figure>
+    </div>
+    <div class="pods">
+      <article><h3>Pod 1</h3><p>6 strategies · BTC, ES, NQ<br>Sharpe 1.65 · CAGR 27.4%</p></article>
+      <article><h3>Pod 2</h3><p>10 strategies · BTC, ES, GC, NQ<br>Sharpe 1.99 · CAGR 15.2%</p></article>
+      <article><h3>Pod 3</h3><p>9 strategies · BTC, GC, NQ, YM<br>Sharpe 1.69 · CAGR 9.1%</p></article>
+      <article><h3>Pod 4</h3><p>35 strategies · five markets<br>Sharpe 1.42 · CAGR 1.1%</p></article>
+      <article><h3>Pod 5</h3><p>16 strategies · BTC, GC, NQ<br>Sharpe 1.50 · CAGR 1.8%</p></article>
+    </div>
+    <p class="note">From 16 to 20 November 2026 the paper book closed 126 trades across 50 strategies for $34,855.90, with 58.7% of those trades winners. No order is sent.</p>
+  </section>
+
+  <section class="block" id="gate">
+    <div class="block-head"><h2>What has to be true first</h2></div>
+    <p class="lede">The code is frozen before any of this runs. The checks use data through 31 December 2022, cheapest first, and stop at the first miss. The holdout is opened once, at the end. A rule is not edited after that look.</p>
+    <ol class="gate">
+      <li>
+        <div>
+          <h3>Development P&amp;L</h3>
+          <p>Net of the tick and the commission, over the development window, and still positive after removing any P&amp;L that came only from holding a position across a contract roll.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Novelty</h3>
+          <p>Daily-return correlation under 0.95 against the book and against earlier passes from other families. A port of the same rule to another symbol is exempt from that comparison.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Lookahead</h3>
+          <p>Future bars are corrupted, at the entry minute and at random cuts. The trades already taken must not change. The audit has to come back clean.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Parameter stress</h3>
+          <p>Each parameter is moved to 0.8× and to 1.2×, one at a time. Every variant has to stay net positive. A rule whose times are fixed by the mechanism, with nothing left to turn, skips this step.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Extra slippage</h3>
+          <p>The same trades, with one extra tick of slippage on every fill. Still net positive. A third tick is computed and kept as information. It is not a gate.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Monte Carlo</h3>
+          <p>The sign of each development trade is shuffled 2,000 times. The real P&amp;L has to beat that null at p &lt; 0.05. Separately, 2,000 bootstrap resamples of the same trades have to finish positive at least 95% of the time.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Random timing</h3>
+          <p>The same trades keep their side and their holding length and are moved onto 1,000 random sessions. The real timing has to beat that null at p &lt; 0.10. A rule that trades almost every session at one clock time is judged by a shuffle of the minute inside the session, because a session shuffle would leave the clock time in place.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Sealed holdout</h3>
+          <p>From 1 January 2023: Sharpe above zero, net P&amp;L above zero, and still above zero after the roll adjustment, with at least one trade. The development portion of that full run has to match the development run.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+</main>
+<main id="home">
+  <section class="hero" id="top">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Quantitative research · London</p>
+        <h1>Benjamin <em>Li</em></h1>
+        <p class="lede">I’m a UCL Robotics and AI student interested in how machine learning can help us make better decisions in uncertain environments. Much of my work sits in markets: building models, testing ideas and being honest about what survives the test.</p>
+        <p class="lede">Mosaic Alpha Research is where I put that approach into practice: a systematic futures research platform built around realistic costs, careful validation and a clear separation between research and live results.</p>
+        <p class="meta">
+          <span>UCL, MEng Robotics &amp; Artificial Intelligence, 2023–2027</span>
+          <span>English and Mandarin</span>
+          <span><a href="mailto:benjamin.li.23@ucl.ac.uk">benjamin.li.23@ucl.ac.uk</a></span>
+          <span><a href="https://www.linkedin.com/in/benjaminbiweili">LinkedIn</a></span>
+        </p>
+      </div>
+      <nav class="index" aria-label="Portfolio">
+        <a href="#work"><span>01</span><b>Work</b><em>Prediction markets and PredictNow</em></a>
+        <a href="#competitions"><span>02</span><b>Competitions</b><em>Chessathon and Battlecode</em></a>
+        <a href="#projects"><span>03</span><b>Projects</b><em>Models, engines, and Mosaic</em></a>
+        <a href="#mosaic"><span>04</span><b>Mosaic</b><em>The futures book and the gate</em></a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="block" id="work">
+    <div class="block-head"><h2>Work</h2></div>
+
+    <a class="item" href="#markets">
+      <div class="when">Sep 2026 – present<br>Remote</div>
+      <div>
+        <h3>Quantitative research consultant</h3>
+        <p class="where">Prediction markets · Python</p>
+        <p>Advising a confidential client on whether systematic prediction-market trading is feasible: broker infrastructure, APIs, market structure, data, and what can actually be executed.</p>
+        <p>Built an execution-aware paper-trading engine with fees, one second of latency, a cap at half the displayed depth, and position limits. The work focuses on the gap between a theoretical signal and an executable trade.</p>
+      </div>
+    </a>
+
+    <a class="item" href="#predictnow">
+      <div class="when">Mar 2025 – Oct 2025<br>Remote</div>
+      <div>
+        <h3>AI quantitative research intern</h3>
+        <p class="where">PredictNow.AI · Python</p>
+        <p>With Ernest Chan, a PPO portfolio optimiser pre-trained by imitation learning. On its own it reached a Sharpe of 0.8 against 0.69 for the S&amp;P 500. Paired with a hidden Markov regime model, the Sharpe was about 0.98. The window is 2014 to mid-2025.</p>
+      </div>
+    </a>
+  </section>
+
+  <section class="block" id="projects">
+    <div class="block-head"><h2>Projects</h2></div>
+    <div class="cards">
+      <a class="card wide" href="#thesis">
+        <div class="when">Oct 2026 – present · UCL final-year project</div>
+        <h3>World models for financial markets</h3>
+        <p>Latent market representations and historical state retrieval, for naming a regime and for a better representation of the feature set.</p>
+        <div class="foot">Python · London</div>
+      </a>
+      <a class="card" href="#mosaic">
+        <div class="when">Jun 2026 – present</div>
+        <h3>Mosaic Alpha Research</h3>
+        <p>A futures book of pre-registered rules, and the platform around it. A strategy pays its costs, then has to clear a fixed gate and one sealed holdout before it joins a pod.</p>
+        <div class="foot">The book and the gate</div>
+      </a>
+      <a class="card" href="#metalabel">
+        <div class="when">Oct 2026</div>
+        <h3>PPO meta-labeller</h3>
+        <p>A reinforcement-learning filter on a tail-risk strategy. It decides whether to take each signal. Maximum drawdown fell by about 30%, and Sharpe rose by about 13%.</p>
+        <div class="foot">LinkedIn write-up</div>
+      </a>
+      <a class="card" href="#chess">
+        <div class="when">Sep 2026 · Optiver</div>
+        <h3>Chess engine</h3>
+        <p>Top 16 of 465 teams, through to the London final. A Numba chess engine with alpha-beta Negamax and a quantised HalfKP NNUE, fine-tuned with DAgger self-play.</p>
+        <div class="foot">Python, PyTorch, Numba · GitHub</div>
+      </a>
+      <a class="card" href="#pedestrian">
+        <div class="when">May 2026 · UCL third-year group project</div>
+        <h3>Pedestrian trajectories</h3>
+        <p>Conformal prediction inside a deep-RL trajectory reward. The safety radius tightened by 0.6% on average at 95% coverage. A variance smoother cut minADE@20 by 6.7%.</p>
+        <div class="foot">Python · GitHub</div>
+      </a>
+      <a class="card" href="#benchmark">
+        <div class="when">Mar 2026 · UCL deep learning</div>
+        <h3>CNN and language-model benchmark</h3>
+        <p>A PyTorch harness for CNNs and language models: fine-tuned GPT-2 and compared accuracy, inference latency, and energy.</p>
+        <div class="foot">Python, Hugging Face</div>
+      </a>
+    </div>
+  </section>
+
+  <section class="block" id="study">
+    <div class="block-head"><h2>Study</h2></div>
+    <div class="study">
+      <a href="#ucl">
+        <span class="when">Sep 2023 – Jun 2027 · London</span>
+        <h3>University College London</h3>
+        <p>MEng Robotics &amp; Artificial Intelligence, predicted first. Machine learning, reinforcement learning, deep learning, data analysis, data structures, and modelling.</p>
+      </a>
+      <a href="#stowe">
+        <span class="when">Sep 2017 – Jun 2022 · Buckingham</span>
+        <h3>Stowe School</h3>
+        <p>Academic scholar and senior prefect. A-levels: Mathematics A*, Further Mathematics A*, Chemistry A*, Biology A.</p>
+      </a>
+    </div>
+    <div class="skills">
+      <div>
+        <h3>Research</h3>
+        <p>Reinforcement learning, algorithmic trading, imitation learning, time series, portfolio optimisation, regime detection, conformal prediction, prediction markets.</p>
+      </div>
+      <div>
+        <h3>Tools</h3>
+        <p>Python, NumPy, pandas, PyTorch, scikit-learn, Stable-Baselines3, Gymnasium, Ray, C, MATLAB, Git, Docker, LangChain, LangGraph.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<main id="read" hidden>
+  <section class="hero">
+    <p class="eyebrow"><a id="readBack" href="#top">Back</a></p>
+    <p class="eyebrow" id="readKicker"></p>
+    <h1 class="section" id="readTitle"></h1>
+    <p class="lede" id="readLede"></p>
+    <p class="meta" id="readLinks"></p>
+  </section>
+  <section class="block prose" id="readBody"></section>
+</main>
+<footer>
+  <div class="in">
+    <span>Benjamin Li</span>
+    <span>
+      <a href="mailto:benjamin.li.23@ucl.ac.uk">Email</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.linkedin.com/in/benjaminbiweili">LinkedIn</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/benbwli">GitHub</a>
+    </span>
+  </div>
+</footer>
 <script>
-const stories={
- mosaic:{label:'Independent research',title:'Mosaic Alpha Research',summary:'A place to turn market ideas into research that can be challenged.',body:[['The question','A plausible story about a market is only a starting point. I wanted a more disciplined way to ask whether an idea survives contact with data, realistic costs and unseen periods.'],['The work','Mosaic brings research and tooling together around a consistent testing process. Ideas are specified before evaluation, assessed with trading costs, and held to a common standard before they are considered for a paper portfolio.'],['What matters','The interesting part is not finding a convincing backtest; it is understanding how easily that result can break. The project has made me more careful about separating a good explanation from evidence that can actually support it.']]},
- predictnow:{label:'Research · PredictNow.AI · 2025',title:'Learning to build a portfolio',summary:'Exploring how reinforcement learning can make portfolio decisions in changing markets.',post:'7477515683120091137',url:'https://www.linkedin.com/posts/benjaminbiweili_ai-aiinfinance-finance-activity-7477515683120091137-LwSt',body:[['The question','Markets are a difficult environment for reinforcement learning: the data is noisy, the rules change, and a model can look smart simply because it has learned the past. During my internship at PredictNow.AI, I worked with Ernest Chan on a portfolio research project built around that problem.'],['The approach','We explored ways to give a reinforcement-learning agent a more useful starting point and a manageable set of decisions. We also looked at how market regimes could inform the portfolio, alongside the less glamorous but essential work of testing the data pipeline.'],['What I took away','The work reinforced how much the credibility of a result depends on the process behind it. Preventing lookahead and testing alternative explanations are every bit as important as the model itself.']]},
- metalabel:{label:'Research · Machine learning',title:'When should a model sit out?',summary:'A reinforcement-learning experiment in deciding which signals to take.',post:'7519487945255325696',url:'https://www.linkedin.com/posts/benjaminbiweili_does-ppo-for-meta-labelling-work-marcos-activity-7519487945255325696-btDp',body:[['The idea','A strategy does not have to act on every signal it produces. Meta-labelling adds a second decision: given a signal, is this one worth taking? I explored whether a reinforcement-learning agent could make that decision.'],['The experiment','I trained a filter on signals from an existing tail-risk strategy and evaluated it across rolling out-of-sample periods. The aim was to understand the trade-off between taking fewer opportunities and improving the shape of returns.'],['The result','In this experiment, the filter reduced drawdown and improved risk-adjusted performance while giving up some total return. That trade-off is more interesting to me than a single headline number: a useful model should make its costs clear as well as its benefits.']]},
- thesis:{label:'Research · UCL · In progress',title:'World models for financial markets',summary:'Can a model represent a market state in a way that makes its history easier to understand?',body:[['The question','Market data is high-dimensional and changes over time. For my final-year project, I am exploring representations that bring related market states closer together and make it possible to retrieve relevant historical examples.'],['The motivation','A useful representation could help describe the environment a model is operating in, rather than treating every observation as an isolated point. The project is ongoing, so the focus is on asking a clear question and testing whether the representation is meaningful.']]},
- markets:{label:'Consulting · Prediction markets',title:'From idea to execution',summary:'Investigating the practical side of systematic trading in prediction markets.',body:[['The brief','A promising idea is only useful if it can be implemented. For a confidential client, I have been examining the infrastructure, data and market structure behind systematic prediction-market trading.'],['The work','I built a paper-trading framework that accounts for practical execution constraints. It provides a way to explore how an idea behaves when the gap between a theoretical opportunity and a tradeable one is taken seriously.'],['The lesson','Simulation is a tool for asking better questions, not proof of live performance. The important work is understanding which assumptions matter and what needs to be checked before taking a system further.']]},
- chess:{label:'Competition · Optiver · 2026',title:'Building a chess engine',summary:'A chess and machine-learning hackathon, from local experiments to the London final.',body:[['The challenge','In Optiver’s AI Chessathon, our team built a chess engine and reached the London final, placing in the top 16 of 465 teams.'],['The build','The engine combined a search procedure with a learned position evaluator. We used local games to test changes, balancing the appeal of a clever idea against the practical question of whether it actually made the engine stronger.'],['What stayed with me','Chess makes feedback unusually clear: a change has to survive games, time limits and opponents. It was a great exercise in making research decisions under constraints.']]},
- battlecode:{label:'Competition · Cambridge · 2026',title:'Battlecode',summary:'An autonomous agent for a competitive strategy game, built and tested as a team.',body:[['The challenge','Cambridge Battlecode asks teams to build agents that make decisions in a shared game environment. Our team qualified for the finals, placing third in the UK and ninth overall in the qualifying field.'],['The build','Our bot was written in C++ and had to make decisions under a strict compute budget. The work brought together strategy, movement and combat with a testing toolkit for comparing changes across games.'],['What I learned','It was a reminder that a strong system is more than a collection of clever components. The pieces have to work together, and a disciplined testing process is what helps a team tell progress from noise.']]},
- pedestrian:{label:'Research · UCL · Group project',title:'Predicting pedestrian movement',summary:'Bringing uncertainty into trajectory prediction for safer decisions.',body:[['The problem','Predicting where someone will walk is inherently uncertain. In a third-year group project, we explored how to make that uncertainty useful to a model predicting pedestrian trajectories.'],['The approach','We incorporated conformal prediction into a reinforcement-learning trajectory model and investigated a way to make successive forecasts more consistent. The project brought together prediction quality and the practical need to reason about uncertainty.'],['The takeaway','A forecast is more useful when it communicates what it does not know. That principle matters wherever a downstream decision depends on a model’s prediction.']]},
- benchmark:{label:'Engineering · UCL',title:'Looking beyond accuracy',summary:'A practical framework for comparing machine-learning models on more than one measure.',body:[['The project','For a deep-learning project, I built a PyTorch benchmarking harness to compare convolutional and language models. Alongside model performance, it considered inference latency and energy.'],['The motivation','Accuracy is only one part of the story. A model that performs well on a benchmark may be a poor fit for a real application if it is too slow or expensive to run. Measuring those trade-offs makes comparisons more useful.']]}
+const root = document.documentElement;
+const home = document.getElementById("home");
+const competitions = document.getElementById("competitions");
+const lab = document.getElementById("mosaic");
+const read = document.getElementById("read");
+try {
+  const saved = localStorage.getItem("site-theme");
+  if (saved) root.dataset.theme = saved;
+} catch (e) {}
+const dark = () => root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+document.getElementById("themeBtn").addEventListener("click", () => {
+  root.dataset.theme = dark() ? "light" : "dark";
+  try { localStorage.setItem("site-theme", root.dataset.theme); } catch (e) {}
+  draw();
+});
+
+let charts = null;
+
+function palette() {
+  const s = getComputedStyle(root);
+  const v = (name) => s.getPropertyValue(name).trim();
+  return { ink: v("--ink"), muted: v("--muted"), line: v("--line"), good: v("--good"), ink2: v("--ink-2") };
+}
+function frame(canvas) {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const w = canvas.clientWidth;
+  const h = canvas.clientHeight;
+  if (w < 20 || h < 20) return null;
+  canvas.width = Math.round(w * dpr);
+  canvas.height = Math.round(h * dpr);
+  const g = canvas.getContext("2d");
+  g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  g.clearRect(0, 0, w, h);
+  return { g, w, h };
+}
+function money(n) {
+  const sign = n < 0 ? "−" : "";
+  const a = Math.abs(n);
+  if (a >= 1e6) return sign + "$" + (a / 1e6).toFixed(2) + "m";
+  if (a >= 10000) return sign + "$" + Math.round(a / 1000) + "k";
+  if (a >= 1000) return sign + "$" + (a / 1000).toFixed(1) + "k";
+  return sign + "$" + Math.round(a);
+}
+function exact(n) {
+  const sign = n < 0 ? "−" : "";
+  return sign + "$" + Math.round(Math.abs(n)).toLocaleString("en-US");
+}
+function xOf(i, n, pad, w) {
+  if (n <= 1) return pad.l;
+  return pad.l + (i / (n - 1)) * (w - pad.l - pad.r);
+}
+function yOf(v, min, max, pad, h) {
+  const span = max - min || 1;
+  return pad.t + (1 - (v - min) / span) * (h - pad.t - pad.b);
+}
+
+function equity(canvas, dates, values, split, step) {
+  const box = frame(canvas);
+  if (!box) return;
+  const { g, w, h } = box;
+  const c = palette();
+  const pad = { l: 62, r: 14, t: 16, b: 28 };
+  const min = Math.min(...values);
+  const max = Math.max(...values);
+  const span = max - min || 1;
+  let lo = min - span * 0.08;
+  const hi = max + span * 0.08;
+  if (min >= 0 && lo < 0) lo = 0;
+  g.strokeStyle = c.line;
+  g.fillStyle = c.muted;
+  g.font = "11px Inter, system-ui, sans-serif";
+  g.textAlign = "right";
+  g.textBaseline = "middle";
+  for (let k = 0; k < 4; k++) {
+    const v = lo + (hi - lo) * (k / 3);
+    const y = yOf(v, lo, hi, pad, h);
+    g.beginPath();
+    g.moveTo(pad.l, y);
+    g.lineTo(w - pad.r, y);
+    g.stroke();
+    g.fillText(money(v), pad.l - 8, y);
+  }
+  const cut = Math.max(split, 0);
+  const sx = xOf(cut, dates.length, pad, w);
+  g.save();
+  g.setLineDash([3, 4]);
+  g.beginPath();
+  g.moveTo(sx, pad.t);
+  g.lineTo(sx, h - pad.b);
+  g.stroke();
+  g.restore();
+  g.textAlign = "left";
+  g.textBaseline = "top";
+  g.fillText("2023", Math.min(sx + 6, w - pad.r - 28), pad.t);
+  function stroke(from, to, color) {
+    g.beginPath();
+    g.strokeStyle = color;
+    g.lineWidth = 1.6;
+    g.lineJoin = "round";
+    for (let i = from; i <= to; i++) {
+      const x = xOf(i, dates.length, pad, w);
+      const y = yOf(values[i], lo, hi, pad, h);
+      if (i === from) g.moveTo(x, y);
+      else if (step) {
+        const xp = xOf(i - 1, dates.length, pad, w);
+        g.lineTo(x, yOf(values[i - 1], lo, hi, pad, h));
+        g.lineTo(x, y);
+      } else g.lineTo(x, y);
+    }
+    g.stroke();
+  }
+  stroke(0, cut, c.ink);
+  stroke(cut, dates.length - 1, c.good);
+  g.fillStyle = c.muted;
+  g.textAlign = "left";
+  g.textBaseline = "bottom";
+  g.fillText(dates[0].slice(0, 4), pad.l, h - 6);
+  g.textAlign = "right";
+  g.fillText(dates[dates.length - 1].slice(0, 7), w - pad.r, h - 6);
+}
+
+function histogram(canvas, spec, actual) {
+  const box = frame(canvas);
+  if (!box) return;
+  const { g, w, h } = box;
+  const c = palette();
+  const pad = { l: 36, r: 12, t: 22, b: 28 };
+  const edges = spec.edges;
+  const counts = spec.counts;
+  const xmin = Math.min(edges[0], actual);
+  const xmax = Math.max(edges[edges.length - 1], actual);
+  const span = (xmax - xmin) || 1;
+  const x0 = xmin - span * 0.04;
+  const x1 = xmax + span * 0.08;
+  const ymax = Math.max(...counts) * 1.18 || 1;
+  const X = (v) => pad.l + ((v - x0) / (x1 - x0)) * (w - pad.l - pad.r);
+  const Y = (v) => pad.t + (1 - v / ymax) * (h - pad.t - pad.b);
+  g.strokeStyle = c.line;
+  g.beginPath();
+  g.moveTo(pad.l, Y(0));
+  g.lineTo(w - pad.r, Y(0));
+  g.stroke();
+  g.fillStyle = c.muted;
+  for (let i = 0; i < counts.length; i++) {
+    const a = X(edges[i]) + 0.5;
+    const b = X(edges[i + 1]) - 0.5;
+    const y = Y(counts[i]);
+    g.fillRect(a, y, Math.max(b - a, 1), Y(0) - y);
+  }
+  if (x0 < 0 && x1 > 0) {
+    g.save();
+    g.setLineDash([2, 3]);
+    g.strokeStyle = c.line;
+    g.beginPath();
+    g.moveTo(X(0), pad.t);
+    g.lineTo(X(0), h - pad.b);
+    g.stroke();
+    g.restore();
+  }
+  const ax = X(actual);
+  g.strokeStyle = c.good;
+  g.lineWidth = 1.6;
+  g.beginPath();
+  g.moveTo(ax, pad.t);
+  g.lineTo(ax, h - pad.b);
+  g.stroke();
+  g.fillStyle = c.good;
+  g.font = "11px Inter, system-ui, sans-serif";
+  g.textBaseline = "bottom";
+  const label = exact(actual);
+  const tw = g.measureText(label).width;
+  g.textAlign = ax + 6 + tw > w - pad.r ? "right" : "left";
+  g.fillText(label, g.textAlign === "right" ? ax - 6 : ax + 6, pad.t - 2);
+  g.fillStyle = c.muted;
+  g.textBaseline = "bottom";
+  g.textAlign = "left";
+  g.fillText(money(edges[0]), pad.l, h - 6);
+  const endX = X(edges[edges.length - 1]);
+  g.textAlign = endX > w * 0.72 ? "right" : "left";
+  g.fillText(money(edges[edges.length - 1]), endX, h - 6);
+}
+
+function bars(canvas, labels, values, base) {
+  const box = frame(canvas);
+  if (!box) return;
+  const { g, w, h } = box;
+  const c = palette();
+  const pad = { l: 118, r: 16, t: 12, b: 22 };
+  const max = Math.max(...values, base || 0) * 1.08;
+  const n = values.length;
+  const row = (h - pad.t - pad.b) / n;
+  g.font = "11px Inter, system-ui, sans-serif";
+  g.textBaseline = "middle";
+  values.forEach((v, i) => {
+    const y = pad.t + row * i + row * 0.18;
+    const bh = row * 0.64;
+    const bw = ((w - pad.l - pad.r) * v) / max;
+    g.fillStyle = c.ink;
+    g.globalAlpha = 0.75;
+    g.fillRect(pad.l, y, bw, bh);
+    g.globalAlpha = 1;
+    g.fillStyle = c.muted;
+    g.textAlign = "right";
+    g.fillText(labels[i], pad.l - 8, y + bh / 2);
+  });
+  if (base) {
+    const x = pad.l + ((w - pad.l - pad.r) * base) / max;
+    g.save();
+    g.setLineDash([3, 3]);
+    g.strokeStyle = c.good;
+    g.beginPath();
+    g.moveTo(x, pad.t);
+    g.lineTo(x, h - pad.b);
+    g.stroke();
+    g.restore();
+  }
+  g.fillStyle = c.muted;
+  g.textAlign = "left";
+  g.textBaseline = "bottom";
+  g.fillText("$0", pad.l, h - 4);
+  g.textAlign = "right";
+  g.fillText(money(max / 1.08), w - pad.r, h - 4);
+}
+
+function draw() {
+  if (!charts || lab.hidden) return;
+  const book = charts.book;
+  const bookCut = book.dates.findIndex((d) => d >= book.split);
+  equity(document.getElementById("bookEq"), book.dates, book.equity, bookCut, false);
+
+}
+
+const pieces = {
+  markets: {
+    nav: "#work", back: "#work", backLabel: "Work",
+    kicker: "Sep 2026 – present · Remote",
+    title: "Prediction markets",
+    lede: "Advising a confidential client on whether systematic prediction-market trading can actually be executed.",
+    body: [
+      { text: "The work is the feasibility question: broker infrastructure, APIs, market structure, which data exists, and what the execution constraints rule out." },
+      { text: "I built an execution-aware paper-trading engine around those constraints. It charges fees, waits one second, will not take more than half the displayed depth, and caps position size. A simulated $10,000 book grew to multiple six figures." },
+      { text: "The current work is moving that paper book toward live trading." }
+    ]
+  },
+  predictnow: {
+    nav: "#work", back: "#work", backLabel: "Work",
+    kicker: "Mar 2025 – Oct 2025 · PredictNow.AI",
+    title: "A reinforcement-learning portfolio",
+    lede: "The note I wrote after working with Ernest Chan on a deep reinforcement-learning portfolio.",
+    links: [{ href: "https://www.linkedin.com/posts/benjaminbiweili_ai-aiinfinance-finance-activity-7477515683120091137-LwSt", label: "LinkedIn" }],
+    body: [
+      { text: "Using markets as an environment for deep reinforcement learning is difficult. They are complex and they do not stay still. A lot of proof-of-concept portfolio models cannot beat the risk-adjusted return of simply holding the S&P 500." },
+      { text: "We approached that in three ways." },
+      { kind: "ul", items: [
+        "Imitation learning, to pre-train the policy. The expert data was built to maximise Sharpe, so PPO started from a sensible policy and its exploration was more useful.",
+        "A smaller action space. Eleven S&P sub-indices were grouped into cross-sectional mean-reversion and momentum. That stopped the model fitting noise in single names, and it made the problem smaller.",
+        "A large policy network that was permanently pruned, so the model could scale without keeping every weight."
+      ]},
+      { text: "On its own, from 2014 to mid-2025, the model reached a Sharpe of 0.8, against 0.69 for buying and holding the S&P 500. Paired with a hidden Markov model that switches between risk-on and risk-off, the Sharpe was about 0.98." },
+      { text: "More than 30 variations were tested over ten weeks, with predictive features, unit tests, and lookahead checks. I presented the work to senior stakeholders and to clients including Bloomberg and Citi." },
+      { text: "What stayed with me was the standard of the robustness checks, and keeping the whole pipeline free of lookahead, including while the features were being built." }
+    ]
+  },
+  thesis: {
+    nav: "#projects", back: "#projects", backLabel: "Projects",
+    kicker: "Oct 2026 – present · UCL",
+    title: "World models for financial markets",
+    lede: "Final-year project. Latent market representations, and retrieving a historical state.",
+    body: [
+      { text: "The project is about representing a market in a latent space, and being able to retrieve a past state of it. The point of that retrieval is to name the regime, and to give the feature set a better representation than the raw series." },
+      { text: "It is in progress. Python, in London." }
+    ]
+  },
+  metalabel: {
+    nav: "#projects", back: "#projects", backLabel: "Projects",
+    kicker: "Oct 2026",
+    title: "Does PPO for meta-labelling work?",
+    lede: "Marcos López de Prado’s meta-labelling, recast as a reinforcement-learning agent that takes or skips a signal.",
+    links: [{ href: "https://www.linkedin.com/posts/benjaminbiweili_does-ppo-for-meta-labelling-work-marcos-activity-7519487945255325696-btDp", label: "LinkedIn" }],
+    body: [
+      { text: "Meta-labelling is straightforward. One strategy generates a trade. A second model decides whether to take it, usually with supervised learning." },
+      { text: "I adapted that to reinforcement learning with proximal policy optimisation. Instead of training a classifier on trade labels, I trained an agent to take or skip signals from a tail-risk strategy. That is a hard place to start. Returns vary a lot, and a handful of large trades can dominate. The agent has to learn from that uneven reward." },
+      { text: "At each signal the agent outputs a value between −1 and 1. Below zero, it skips the trade. Otherwise it follows the original strategy." },
+      { text: "I also randomised which training days the environments sampled. Ten environments walking through similar stretches of data would otherwise share almost the same experience, with only the seed differing. Sampling different days spread the strategy’s occasional large outcomes across updates, instead of several environments hitting them together." },
+      { text: "The sequence inside each day stays chronological. Each decision only sees information available at that time, and the randomisation stays inside the training window. It does not pull later evaluation data into training." },
+      { text: "I trained six agents and averaged their outputs for the final take-or-skip decision. Evaluation was a rolling 24-month training window followed by three months out of sample." },
+      { kind: "h", text: "What changed" },
+      { kind: "ul", items: [
+        "Maximum drawdown fell by about 30%.",
+        "Sharpe rose by about 13%.",
+        "The number of trades fell by about 45%.",
+        "Total compounded return fell by about 7%."
+      ]},
+      { text: "It gave up some return to reduce drawdown. The win rate barely moved, so this was not a case of suddenly calling many more winners." },
+      { text: "The features were log returns, volume, time of day, and one strategy-specific indicator. With that little of the strategy itself in the input, the filter improved out-of-sample risk-adjusted performance. That is the part I would reuse: the same take-or-skip agent, on another strategy’s signals." }
+    ]
+  },
+  chess: {
+    nav: "#competitions", back: "#competitions", backLabel: "Competitions",
+    kicker: "Sep 2026 · London",
+    title: "AI Chessathon",
+    lede: "Top 16 of 465 teams in Optiver’s chess and machine-learning hackathon, through to the London final.",
+    links: [{ href: "https://github.com/benbwli/Chessathon", label: "GitHub" }],
+    body: [
+      { text: "The engine is written with Numba. Search is alpha-beta Negamax. The evaluation is a quantised HalfKP NNUE, fine-tuned with DAgger self-play." },
+      { text: "The public repository is the Chessathon submission harness: the agent, the local clock, and the games used to see whether a change helped before uploading it." }
+    ]
+  },
+  battlecode: {
+    nav: "#competitions", back: "#competitions", backLabel: "Competitions",
+    kicker: "Nov 2026 · Cambridge",
+    title: "Cambridge Battlecode",
+    lede: "3rd of 195 in the UK, and 9th of 831 overall. Qualified for the finals.",
+    body: [
+      { text: "The field was sponsored by Hudson River Trading, Jane Street, Citadel, G-Research, QRT, and Anthropic. Qualifying led to the finals, and to an insight event at Hudson River Trading." },
+      { text: "The bot is C++, compiled to WebAssembly, with a fuel budget. Farming is a beam search. Engagement uses imitation learning: gradient-boosted models trained on ranked replays, estimating the probability of a kill and of a death." },
+      { text: "The qualifiers were on 4 and 11 November 2026, and the final on 18 November, on maps the bot had not seen." }
+    ]
+  },
+  pedestrian: {
+    nav: "#projects", back: "#projects", backLabel: "Projects",
+    kicker: "May 2026 · UCL",
+    title: "Safety-aware pedestrian trajectories",
+    lede: "Third-year group project. Conformal prediction inside a deep reinforcement-learning trajectory model.",
+    links: [{ href: "https://github.com/benbwli/drl_for_ptp", label: "GitHub" }],
+    body: [
+      { text: "Conformal prediction went into the reward. The uncertainty-aware safety radius tightened by 0.6% on average, while keeping 95% statistical coverage." },
+      { text: "A variance-based smoother then made consecutive forecasts more consistent. That cut minADE@20 by 6.7%." },
+      { text: "The repository is the training code: a diffusion trajectory model, fine-tuned with reinforcement learning, on the ETH/UCY and Stanford Drone splits." }
+    ]
+  },
+  benchmark: {
+    nav: "#projects", back: "#projects", backLabel: "Projects",
+    kicker: "Mar 2026 · UCL",
+    title: "CNN and language-model benchmark",
+    lede: "A PyTorch harness for comparing convolutional networks and language models on the same footing.",
+    body: [
+      { text: "The harness fine-tuned GPT-2 and ran the convolutional models through the same measurement: accuracy, inference latency, and energy." }
+    ]
+  },
+  ucl: {
+    nav: "#study", back: "#study", backLabel: "Study",
+    kicker: "Sep 2023 – Jun 2027 · London",
+    title: "University College London",
+    lede: "MEng Robotics and Artificial Intelligence. Predicted first.",
+    body: [
+      { text: "The modules closest to the work are machine learning, reinforcement learning, deep learning, data analysis, data structures and algorithms, and modelling and simulation." }
+    ]
+  },
+  stowe: {
+    nav: "#study", back: "#study", backLabel: "Study",
+    kicker: "Sep 2017 – Jun 2022 · Buckingham",
+    title: "Stowe School",
+    lede: "Academic scholar and senior prefect.",
+    body: [
+      { text: "A-levels: Mathematics A*, Further Mathematics A*, Chemistry A*, Biology A." }
+    ]
+  }
 };
-function route(){const key=decodeURIComponent(location.hash.slice(1));const s=stories[key];document.getElementById('home').hidden=!!s;document.getElementById('article').hidden=!s;if(!s){document.getElementById('linkedin-frame').removeAttribute('src');return}document.getElementById('article-label').textContent=s.label;document.getElementById('article-title').textContent=s.title;document.getElementById('article-summary').textContent=s.summary;const body=document.getElementById('article-body');body.replaceChildren();s.body.forEach(([heading,paragraph])=>{const h=document.createElement('h2');h.textContent=heading;const p=document.createElement('p');p.textContent=paragraph;body.append(h,p)});const embed=document.getElementById('embed');embed.hidden=!s.post;const frame=document.getElementById('linkedin-frame');if(s.post){frame.src='https://www.linkedin.com/embed/feed/update/urn:li:activity:'+s.post;document.getElementById('linkedin-link').href=s.url}else frame.removeAttribute('src');window.scrollTo(0,0)}window.addEventListener('hashchange',route);route();
-</script></body></html>
+
+// Longer project notes use the same rendering and navigation as the original site.
+pieces.chess.links.push({href:"https://www.linkedin.com/posts/benjaminbiweili_machinelearning-chess-artificialintelligence-share-7505035143217270784-sjdX/",label:"LinkedIn"});
+pieces.battlecode.links = [{href:"https://www.linkedin.com/posts/benjaminbiweili_cambridgebattlecode-cplusplus-machinelearning-ugcPost-7532936431460286465-G1Y_/",label:"LinkedIn"}];
+pieces.chess.body = [
+ {kind:"h",text:"From the bottom of the leaderboard to the final"},
+ {text:"The Chess x Machine Learning Hackathon, hosted by Encode Club and sponsored by Optiver, challenged teams to build a chess engine under tight time and compute constraints. Our team started in the bottom 20. By the end, we had climbed to 16th out of 465 teams and qualified for the in-person final in London."},
+ {text:"I worked with Hanshang Zhu and Harrison Gardner. What made the experience memorable was the speed of the feedback loop: we would form an idea, build it, play games, and find out whether it really helped. There were plenty of promising ideas that became less convincing once we put them on the board."},
+ {kind:"h",text:"Search meets a learned evaluation"},
+ {text:"Our final engine combined alpha-beta Negamax search with an efficiently updatable neural network, or NNUE. Search explores possible moves; the evaluation network estimates the quality of the positions reached. Both matter: a stronger evaluation can help the engine choose better moves, but if it is too expensive, the engine searches fewer positions within its time limit."},
+ {text:"We initially trained the network on 500 million positions evaluated by Stockfish at depth 10. We then fine-tuned it through DAgger-based self-play, so the training distribution could move towards the kinds of positions our own engine encountered. The final network used eight output heads and a compact 512+512 → 32 → 32 → 1 architecture."},
+ {kind:"h",text:"Making it fast enough to matter"},
+ {text:"A big part of the work was engineering rather than adding another layer of complexity. We focused on board representation, move generation, incremental updates to the evaluation, and search optimisations. Each improvement had to justify its computational cost against the depth and number of positions we could otherwise search."},
+ {text:"The project taught me how closely modelling and systems work are linked. A good idea is most useful when it fits the constraints of the environment, and a disciplined stream of games gives you a much better answer than intuition alone."}
+];
+pieces.battlecode.body = [
+ {kind:"h",text:"An autonomous team in a changing game"},
+ {text:"Cambridge Battlecode 2026 was a multi-week challenge to build a team of autonomous agents. The game drew inspiration from League of Legends: champions had to navigate a map, fight, gather resources and collect gems. Once a match started, there was no human steering the team."},
+ {text:"Alongside Eric Liu, Atharva Gadre and Dev Mehta, I built bentheboss. We finished third in the UK and ninth overall, and reached the 16-team Grand Finals at the Cambridge Union. Our bot was written in C++ and ran under a strict per-turn compute budget, so decision quality and efficiency had to improve together."},
+ {kind:"h",text:"Learning when to commit"},
+ {text:"One experiment I particularly enjoyed was a model to help champions decide when to fight nearby groups of monsters. The question sounds simple, but it depends on the champion, its allies and the group in front of it. A decision that earns resources quickly can also leave a team exposed or waste valuable time."},
+ {text:"We trained a decision-tree ensemble on 1.56 million observations from match replays, then evaluated it on held-out maps and in more than 15,000 simulated games. In those tests it increased gold income. The held-out maps mattered because the final would involve unfamiliar terrain: an improvement on a familiar layout was not enough by itself."},
+ {kind:"h",text:"Testing as part of the bot"},
+ {text:"The wider project required movement, resource collection, combat and team coordination to fit together. We built tools to compare versions and inspect replays, so that a change that looked sensible in isolation could be judged by what happened across complete games."},
+ {text:"The finals week was as much about the people as the code: meeting other teams, visiting Hudson River Trading and seeing the range of approaches people brought to the same game. I came away with a much better appreciation for the work of turning individual ideas into a coherent, robust system."}
+];
+pieces.markets.body = [
+ {kind:"h",text:"The question behind the work"},
+ {text:"Prediction markets are interesting because prices express probabilities, but an apparent opportunity on a screen is not automatically one that can be traded. For a confidential client, I have been looking at the feasibility of systematic trading in these markets: the data available, the infrastructure required and the constraints that matter once an idea meets an order book."},
+ {kind:"h",text:"From market data to a paper book"},
+ {text:"The work began with the practical details: broker and API access, market structure, data quality and the mechanics of placing and managing orders. Those choices shape what can be tested and what can realistically be executed."},
+ {text:"I built an execution-aware paper-trading engine to explore the gap between a signal and a simulated trade. It accounts for fees, latency, available depth and position limits. Those details are easy to omit from a research prototype, but they can change the character of a result."},
+ {kind:"h",text:"What a simulation can tell you"},
+ {text:"Paper trading is a useful way to find operational problems and challenge assumptions before taking additional risk. It is not proof that the same performance will be available live. Market impact, changing liquidity, data quality and the reliability of the execution system all need attention."},
+ {text:"The most useful outcome has been a clearer understanding of what the system would need to do in practice, and which questions are worth answering before moving beyond research. Client-specific methods and results remain confidential."}
+];
+pieces.thesis.body = [
+ {kind:"h",text:"Why represent a market state?"},
+ {text:"A market is more than a single price series. Its behaviour reflects relationships between instruments, changes in volatility and the way those relationships evolve. For my UCL final-year project, I am exploring whether a learned representation can capture useful information about that wider state."},
+ {kind:"h",text:"Learning and retrieval"},
+ {text:"The project looks at mapping market observations into a latent space and retrieving historical states from that representation. The motivation is to make comparisons between periods more useful than looking at individual raw series in isolation, and to explore whether the representation helps describe market regimes."},
+ {text:"Retrieval also gives the model a more interpretable question to answer: which past observations does it regard as similar to the present one? Those examples can then be inspected alongside the features and market context, rather than relying only on a label produced by a model."},
+ {kind:"h",text:"Research in progress"},
+ {text:"The difficult part is deciding what similarity should mean and whether it remains useful outside the data used to learn it. A representation can cluster historical observations neatly without capturing anything that generalises."},
+ {text:"This is ongoing research rather than a finished result. My focus is on defining meaningful evaluation questions, keeping the time ordering of data intact and understanding the limitations of what the model learns."}
+];
+pieces.pedestrian.body = [
+ {kind:"h",text:"Predicting a range of possible futures"},
+ {text:"A person walking through a busy space can choose many plausible paths. For a robot or an autonomous system, a single best guess does not capture the uncertainty that matters when deciding how closely to pass someone. Our third-year UCL group project explored ways to incorporate that uncertainty into pedestrian trajectory prediction."},
+ {kind:"h",text:"A safety-aware training signal"},
+ {text:"We incorporated conformal prediction into the reward of a deep reinforcement-learning trajectory model. The aim was to reason about a safety region around the prediction while maintaining a target level of coverage, rather than treating all forecasts as equally certain."},
+ {text:"In our experiments, the uncertainty-aware safety radius tightened by 0.6% on average while maintaining 95% statistical coverage. We also tested a variance-based smoother to make consecutive forecasts more consistent; this reduced minADE@20 by 6.7%."},
+ {kind:"h",text:"What the numbers mean"},
+ {text:"Coverage describes how often the observed outcome falls within a predicted region under the evaluation conditions. minADE@20 measures the displacement error of the best of 20 sampled trajectories. Neither figure alone tells the whole story about safety in deployment, but together they helped us examine the trade-off between uncertainty, consistency and predictive accuracy."},
+ {text:"The project used a diffusion trajectory model fine-tuned with reinforcement learning on ETH/UCY and Stanford Drone dataset splits. It was a useful lesson in evaluating not only where a model predicts someone will go, but also how confidently and consistently it makes that prediction."}
+];
+pieces.benchmark.body = [
+ {kind:"h",text:"A wider view of model performance"},
+ {text:"A model benchmark often starts and ends with accuracy. For a UCL deep-learning project, I built a PyTorch harness to look at a broader set of questions: how well models perform, how long inference takes, and what energy they use."},
+ {kind:"h",text:"Building a repeatable comparison"},
+ {text:"The project covered convolutional networks and language models, including fine-tuning GPT-2. A shared measurement workflow made it easier to evaluate different runs consistently and to consider computational cost alongside predictive performance."},
+ {text:"Comparisons across model families still need care: tasks, inputs and hardware affect the measurements. The value of the harness was not a universal ranking, but a structured way to see the trade-offs for the particular experiments being run."},
+ {kind:"h",text:"The takeaway"},
+ {text:"The most accurate model is not necessarily the best fit for every application. Latency and energy become part of the design problem when a model has to run under practical constraints. Building the benchmark made those constraints visible rather than treating them as an afterthought."}
+];
+
+function renderPiece(p) {
+  document.getElementById("readBack").href = p.back;
+  document.getElementById("readBack").textContent = p.backLabel;
+  document.getElementById("readKicker").textContent = p.kicker;
+  document.getElementById("readTitle").textContent = p.title;
+  document.getElementById("readLede").textContent = p.lede;
+  const links = document.getElementById("readLinks");
+  links.replaceChildren();
+  (p.links || []).forEach((l) => {
+    const a = document.createElement("a");
+    a.href = l.href;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = l.label;
+    links.appendChild(a);
+  });
+  links.hidden = !p.links;
+  const body = document.getElementById("readBody");
+  body.replaceChildren();
+  p.body.forEach((block) => {
+    if (block.kind === "ul") {
+      const ul = document.createElement("ul");
+      block.items.forEach((t) => {
+        const li = document.createElement("li");
+        li.textContent = t;
+        ul.appendChild(li);
+      });
+      body.appendChild(ul);
+    } else if (block.kind === "h") {
+      const h = document.createElement("h2");
+      h.textContent = block.text;
+      body.appendChild(h);
+    } else {
+      const el = document.createElement("p");
+      el.textContent = block.text;
+      body.appendChild(el);
+    }
+  });
+  const post = (p.links || []).find(l => l.href.includes("linkedin.com/posts/"));
+  if (post) {
+    const match = post.href.match(/(activity|ugcPost|share)-(\d+)/);
+    if (match) {
+      const section = document.createElement("section"); section.className = "linkedin-embed";
+      const heading = document.createElement("h2"); heading.textContent = "The original LinkedIn post";
+      const frame = document.createElement("iframe"); frame.src = "https://www.linkedin.com/embed/feed/update/urn:li:" + match[1] + ":" + match[2]; frame.title = "LinkedIn post about " + p.title; frame.loading = "lazy";
+      const fallback = document.createElement("p"); const link = document.createElement("a"); link.href = post.href; link.target = "_blank"; link.rel = "noopener noreferrer"; link.textContent = "Read the post on LinkedIn"; fallback.appendChild(link);
+      section.append(heading, frame, fallback); body.appendChild(section);
+    }
+  }
+}
+
+let shownPage = "";
+function route() {
+  const hash = location.hash;
+  const caseId = ["#gotobi", "#hedge-band", "#unwind", "#auction"].includes(hash) ? hash : "";
+  const piece = pieces[hash.slice(1)];
+  const page = hash === "#competitions" ? "competitions" : (hash === "#mosaic" || caseId ? "mosaic" : (piece ? "read" : "home"));
+  const arriving = page !== shownPage;
+  shownPage = page;
+  home.hidden = page !== "home";
+  competitions.hidden = page !== "competitions";
+  lab.hidden = page !== "mosaic";
+  read.hidden = page !== "read";
+  if (arriving && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const shown = page === "home" ? home : page === "competitions" ? competitions : page === "mosaic" ? lab : read;
+    shown.classList.remove("enter");
+    void shown.offsetWidth;
+    shown.classList.add("enter");
+  }
+  if (piece) renderPiece(piece);
+  document.querySelectorAll("nav a, a.aside").forEach((a) => {
+    const href = a.getAttribute("href");
+    const current = piece ? piece.nav : (page === "mosaic" ? "#mosaic" : hash);
+    if (href === current) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+  if (page !== "home") {
+    const target = caseId ? document.querySelector(caseId) : null;
+    const go = () => {
+      document.documentElement.style.scrollBehavior = "auto";
+      if (target) target.scrollIntoView();
+      else window.scrollTo(0, 0);
+      document.documentElement.style.scrollBehavior = "";
+    };
+    go();
+    requestAnimationFrame(() => {
+      go();
+      if (page === "mosaic") requestAnimationFrame(draw);
+    });
+  }
+}
+const tabs = [...document.querySelectorAll(".studio-nav [role=tab]")];
+function selectTab(tab) {
+  tabs.forEach((t) => {
+    const on = t === tab;
+    t.setAttribute("aria-selected", on ? "true" : "false");
+    document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+  });
+}
+tabs.forEach((tab, i) => {
+  tab.addEventListener("click", () => selectTab(tab));
+  tab.addEventListener("keydown", (e) => {
+    const dir = e.key === "ArrowDown" || e.key === "ArrowRight" ? 1 : (e.key === "ArrowUp" || e.key === "ArrowLeft" ? -1 : 0);
+    if (!dir) return;
+    e.preventDefault();
+    const next = tabs[(i + dir + tabs.length) % tabs.length];
+    selectTab(next);
+    next.focus();
+  });
+});
+
+document.querySelectorAll("ol.gate li").forEach((li, i) => {
+  li.tabIndex = 0;
+  li.setAttribute("role", "button");
+  li.setAttribute("aria-expanded", i === 0 ? "true" : "false");
+  if (i === 0) li.classList.add("open");
+  const toggle = () => {
+    const open = !li.classList.contains("open");
+    document.querySelectorAll("ol.gate li").forEach((step) => {
+      step.classList.remove("open");
+      step.setAttribute("aria-expanded", "false");
+    });
+    if (open) {
+      li.classList.add("open");
+      li.setAttribute("aria-expanded", "true");
+    }
+  };
+  li.addEventListener("click", toggle);
+  li.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+  });
+});
+
+const podGrid = document.querySelector(".pods");
+podGrid.querySelectorAll("article").forEach((article) => {
+  article.tabIndex = 0;
+  article.setAttribute("role", "button");
+  article.setAttribute("aria-pressed", "false");
+  const toggle = () => {
+    const on = article.classList.contains("on");
+    podGrid.querySelectorAll("article").forEach((a) => {
+      a.classList.remove("on");
+      a.setAttribute("aria-pressed", "false");
+    });
+    if (on) podGrid.classList.remove("is-picked");
+    else {
+      article.classList.add("on");
+      article.setAttribute("aria-pressed", "true");
+      podGrid.classList.add("is-picked");
+    }
+  };
+  article.addEventListener("click", toggle);
+  article.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+  });
+});
+
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const yearGrid = document.querySelector(".years");
+yearGrid.querySelectorAll("div").forEach((d, i) => {
+  const pct = parseFloat(d.querySelector("b").textContent);
+  const bar = document.createElement("i");
+  bar.style.setProperty("--p", String(pct));
+  if (i >= 5) bar.classList.add("oos");
+  d.prepend(bar);
+});
+if (reduceMotion) yearGrid.classList.add("in");
+else new IntersectionObserver((entries) => {
+  entries.forEach((en) => { if (en.isIntersecting) yearGrid.classList.add("in"); });
+}, { threshold: 0.4 }).observe(yearGrid);
+
+document.querySelectorAll(".card").forEach((card) => {
+  card.addEventListener("pointermove", (e) => {
+    const r = card.getBoundingClientRect();
+    card.style.setProperty("--x", (e.clientX - r.left) + "px");
+    card.style.setProperty("--y", (e.clientY - r.top) + "px");
+  });
+});
+
+function countUp(el) {
+  if (el.dataset.counted) return;
+  const raw = el.textContent.trim();
+  const m = raw.match(/^(−|-)?\$?([\d,]+(?:\.\d+)?)(m|%)?$/);
+  el.dataset.counted = "1";
+  if (!m || reduceMotion) return;
+  const neg = !!m[1];
+  const num = parseFloat(m[2].replace(/,/g, ""));
+  const suffix = m[3] || "";
+  const dollar = raw.includes("$");
+  const decimals = (m[2].split(".")[1] || "").length;
+  const commas = m[2].includes(",");
+  const t0 = performance.now();
+  function tick(now) {
+    const t = Math.min(1, (now - t0) / 700);
+    const eased = 1 - Math.pow(1 - t, 3);
+    const v = num * eased;
+    const body = commas ? Math.round(v).toLocaleString("en-US") : (decimals ? v.toFixed(decimals) : String(Math.round(v)));
+    el.textContent = (neg ? "−" : "") + (dollar ? "$" : "") + body + suffix;
+    if (t < 1) requestAnimationFrame(tick);
+    else el.textContent = raw;
+  }
+  requestAnimationFrame(tick);
+}
+const counter = new IntersectionObserver((entries) => {
+  entries.forEach((en) => { if (en.isIntersecting) countUp(en.target); });
+}, { threshold: 0.7 });
+document.querySelectorAll(".stats .v").forEach((el) => counter.observe(el));
+
+const progressEl = document.getElementById("progress");
+function onScroll() {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  progressEl.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + "%";
+  if (home.hidden) return;
+  let current = "";
+  ["study", "projects", "work"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (!current && el && el.getBoundingClientRect().top < 180) current = "#" + id;
+  });
+  document.querySelectorAll("nav a").forEach((a) => {
+    const href = a.getAttribute("href");
+    if (!["#work", "#projects", "#study"].includes(href)) return;
+    if (href === current) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+}
+window.addEventListener("scroll", onScroll, { passive: true });
+
+window.addEventListener("hashchange", route);
+window.addEventListener("resize", draw);
+route();
+onScroll();
+fetch("data/charts.json").then((r) => r.json()).then((c) => {
+  charts = c;
+  draw();
+});
+if (document.fonts) document.fonts.ready.then(draw);
+</script>
+</body>
+</html>
