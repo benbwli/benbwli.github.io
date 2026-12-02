@@ -70,7 +70,7 @@ header.top {
   display: flex; align-items: center; gap: 28px;
 }
 .brand {
-  font-weight: 600; letter-spacing: .18em; font-size: 13px; text-decoration: none;
+  font-weight: 600; letter-spacing: .04em; font-size: 15px; text-decoration: none;
 }
 nav { display: flex; gap: 22px; flex: 1; }
 nav a {
@@ -98,7 +98,7 @@ main.enter { animation: rise .5s cubic-bezier(.2,.7,.2,1) both; }
 section { scroll-margin-top: 84px; }
 .hero { padding: 72px 0 28px; }
 .eyebrow {
-  font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+  font-size: 13px; letter-spacing: .04em; text-transform: none;
   color: var(--muted); margin: 0 0 18px;
 }
 h1 {
@@ -185,7 +185,7 @@ a.case-link .sharpe span {
 .study .when { display: block; margin-bottom: 8px; }
 .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 18px; }
 .skills div { border-top: 1px solid var(--line); padding-top: 14px; }
-.skills h3 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin: 0 0 8px; }
+.skills h3 { font-size: 13px; letter-spacing: .04em; text-transform: none; color: var(--muted); font-weight: 500; margin: 0 0 8px; }
 .skills p { margin: 0; color: var(--ink-2); }
 footer { border-top: 1px solid var(--line); margin-top: 72px; }
 footer .in {
@@ -226,11 +226,11 @@ footer a:hover { color: var(--ink); }
 .mech { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 16px 0; }
 .mech div { padding: 14px 16px 14px 0; font-size: 14px; color: var(--ink-2); }
 .mech div + div { padding-left: 16px; border-left: 1px solid var(--line); }
-.mech b { display: block; font-size: 11px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.mech b { display: block; font-size: 11px; font-weight: 500; letter-spacing: .1em; text-transform: none; color: var(--muted); margin-bottom: 6px; }
 .tablewrap { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
 th, td { text-align: left; padding: 9px 14px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
-th { color: var(--muted); font-weight: 500; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+th { color: var(--muted); font-weight: 500; font-size: 12px; letter-spacing: .06em; text-transform: none; }
 td.n, th.n { text-align: right; }
 .note { font-size: 13px; color: var(--muted); margin: 14px 0 0; max-width: 72ch; }
 td .note { display: block; margin: 4px 0 0; }
@@ -383,7 +383,7 @@ h2 { font-size:clamp(30px,3.7vw,42px); } .card h3 { font-size:24px;line-height:1
 <header class="top">
   <div class="progress" id="progress"></div>
   <div class="bar">
-    <a class="brand" href="#top">BENJAMIN LI</a>
+    <a class="brand" href="#top">Benjamin Li</a>
     <nav>
       <a href="#work">Work</a>
       <a href="#competitions">Competitions</a>
@@ -592,7 +592,7 @@ h2 { font-size:clamp(30px,3.7vw,42px); } .card h3 { font-size:24px;line-height:1
         <div class="when">Recent project · Market tools</div>
         <h3>NQ Tape</h3>
         <p>A Nasdaq-100 futures replay tool for stepping through one-second data, drawing on the chart and practising with a paper trading ticket.</p>
-        <div class="foot">Python · Market data · Replay</div>
+        <div class="foot">Python · Market data · GitHub</div>
       </a>
       <a class="card" href="#discretionary-trading">
         <div class="when">Personal milestone · Trading</div>
@@ -640,7 +640,7 @@ h2 { font-size:clamp(30px,3.7vw,42px); } .card h3 { font-size:24px;line-height:1
         <div class="when">Mar 2026 · UCL deep learning</div>
         <h3>CNN and language-model benchmark</h3>
         <p>A PyTorch harness for CNNs and language models: fine-tuned GPT-2 and compared accuracy, inference latency, and energy.</p>
-        <div class="foot">Python, Hugging Face</div>
+        <div class="foot">Python, Hugging Face · GitHub</div>
       </a>
     </div>
   </section>
@@ -1027,6 +1027,7 @@ const pieces = {
     kicker: "Mar 2026 · UCL",
     title: "CNN and language-model benchmark",
     lede: "A PyTorch harness for comparing convolutional networks and language models on the same footing.",
+    links: [{ href: "https://github.com/benbwli/Deep_Learning_Coursework1", label: "GitHub" }],
     body: [
       { text: "The harness fine-tuned GPT-2 and ran the convolutional models through the same measurement: accuracy, inference latency, and energy." }
     ]
