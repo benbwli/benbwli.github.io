@@ -1,13 +1,3 @@
-# Benjamin Li
+# Benjamin Li — personal website
 
-Portfolio for Benjamin Li, an MEng Robotics and Artificial Intelligence student at University College London.
-
-[benbwli.github.io](https://benbwli.github.io/)
-
-The site is one static page: HTML, CSS and JavaScript, with no build step. Work, competitions, projects and study are on the main page. Mosaic Alpha Research is a separate page.
-
-To preview it locally:
-
-```bash
-python3 -m http.server
-```
+A static portfolio for GitHub Pages. Open `index.html` or run `python3 -m http.server` to preview it locally. Project stories live in the `stories` object in `index.html`; LinkedIn posts use their public embed URLs with a link as a fallback.
