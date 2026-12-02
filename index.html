@@ -608,8 +608,8 @@ h2 { font-size:clamp(30px,3.7vw,42px); } .card h3 { font-size:24px;line-height:1
       </a>
       <a class="card" href="#thesis">
         <div class="when">Oct 2026 – present · UCL final-year project</div>
-        <h3>World models for financial markets</h3>
-        <p>Latent market representations and historical state retrieval, for naming a regime and for a better representation of the feature set.</p>
+        <h3>Time-series forecasting under distribution shift</h3>
+        <p>Investigating forecasting errors in pretrained time-series foundation models, and building a benchmark to evaluate their robustness when data changes.</p>
         <div class="foot">Python · London</div>
       </a>
       <a class="card" href="#mosaic">
@@ -960,12 +960,9 @@ const pieces = {
   thesis: {
     nav: "#projects", back: "#projects", backLabel: "Projects",
     kicker: "Oct 2026 – present · UCL",
-    title: "World models for financial markets",
-    lede: "Final-year project. Latent market representations, and retrieving a historical state.",
-    body: [
-      { text: "The project is about representing a market in a latent space, and being able to retrieve a past state of it. The point of that retrieval is to name the regime, and to give the feature set a better representation than the raw series." },
-      { text: "It is in progress. Python, in London." }
-    ]
+    title: "Forecasting under distribution shift",
+    lede: "My UCL final-year project investigates forecasting errors in pretrained time-series foundation models when the data they encounter changes.",
+    body: []
   },
   metalabel: {
     nav: "#projects", back: "#projects", backLabel: "Projects",
@@ -1089,16 +1086,19 @@ pieces.markets.body = [
  {text:"Paper trading is a useful way to find operational problems and challenge assumptions before taking additional risk. It is not proof that the same performance will be available live. Market impact, changing liquidity, data quality and the reliability of the execution system all need attention."},
  {text:"The most useful outcome has been a clearer understanding of what the system would need to do in practice, and which questions are worth answering before moving beyond research. Client-specific methods and results remain confidential."}
 ];
+pieces.thesis.title = "Forecasting under distribution shift";
+pieces.thesis.lede = "My UCL final-year project investigates forecasting errors in pretrained time-series foundation models when the data they encounter changes.";
 pieces.thesis.body = [
- {kind:"h",text:"Why represent a market state?"},
- {text:"A market is more than a single price series. Its behaviour reflects relationships between instruments, changes in volatility and the way those relationships evolve. For my UCL final-year project, I am exploring whether a learned representation can capture useful information about that wider state."},
- {kind:"h",text:"Learning and retrieval"},
- {text:"The project looks at mapping market observations into a latent space and retrieving historical states from that representation. The motivation is to make comparisons between periods more useful than looking at individual raw series in isolation, and to explore whether the representation helps describe market regimes."},
- {text:"Retrieval also gives the model a more interpretable question to answer: which past observations does it regard as similar to the present one? Those examples can then be inspected alongside the features and market context, rather than relying only on a label produced by a model."},
- {kind:"h",text:"Research in progress"},
- {text:"The difficult part is deciding what similarity should mean and whether it remains useful outside the data used to learn it. A representation can cluster historical observations neatly without capturing anything that generalises."},
- {text:"This is ongoing research rather than a finished result. My focus is on defining meaningful evaluation questions, keeping the time ordering of data intact and understanding the limitations of what the model learns."}
+ {kind:"h",text:"The research question"},
+ {text:"Pretrained time-series foundation models are designed to make forecasts across a range of datasets. But the data a model encounters in practice may differ from the data it was trained on. My final-year project asks how that distribution shift affects forecasting errors, and what can be done to reduce them."},
+ {kind:"h",text:"Making robustness measurable"},
+ {text:"I am developing a benchmark to evaluate how these models behave under distribution shift. The goal is to make their robustness easier to compare and to examine where performance changes as the characteristics of the data change."},
+ {kind:"h",text:"Investigating ways to reduce errors"},
+ {text:"Alongside the benchmark, I am investigating methods to mitigate forecasting errors under shift. The challenge is not simply to improve a score on familiar data, but to understand whether an approach remains useful when the conditions at evaluation differ."},
+ {kind:"h",text:"Work in progress"},
+ {text:"This is an ongoing UCL MEng project. I am keeping the emphasis on the research question and evaluation framework while the work develops, rather than presenting preliminary ideas as established results."}
 ];
+
 pieces.pedestrian.body = [
  {kind:"h",text:"Predicting a range of possible futures"},
  {text:"A person walking through a busy space can choose many plausible paths. For a robot or an autonomous system, a single best guess does not capture the uncertainty that matters when deciding how closely to pass someone. Our third-year UCL group project explored ways to incorporate that uncertainty into pedestrian trajectory prediction."},
